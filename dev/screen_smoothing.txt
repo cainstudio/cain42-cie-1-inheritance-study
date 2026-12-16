@@ -1,0 +1,37 @@
+smoothing 4
+0 SAME   FRESH solved  17.0% wrong  3.9 units/task  10408 (learning   17) by gen 14.8 17.1 18.8 16.0 18.4
+0 SAME   ALL   solved  19.4% wrong  3.3 units/task  10180 (learning   32) by gen 14.8 19.8 20.6 22.0 20.0
+0 SAME   INV   solved  19.6% wrong  4.2 units/task  10252 (learning  141) by gen 15.2 21.2 21.5 20.1 20.1
+0 SAME   SHAPEF solved  18.3% wrong  4.0 units/task  10340 (learning   43) by gen 17.0 20.1 19.0 16.0 19.2
+0 SAME   SHAPE solved  22.6% wrong  4.0 units/task   9916 (learning  166) by gen 17.0 21.4 24.9 25.0 25.0
+smoothing 30
+0 SAME   FRESH solved  15.6% wrong  4.2 units/task  10606 (learning   16) by gen 12.0 15.5 18.5 14.2 17.6
+0 SAME   ALL   solved  23.4% wrong  4.3 units/task   9858 (learning   32) by gen 12.0 22.9 26.9 26.0 29.1
+0 SAME   INV   solved  25.4% wrong  4.2 units/task   9803 (learning  117) by gen 13.2 25.9 29.6 28.0 30.2
+0 SAME   SHAPEF solved  17.4% wrong  4.2 units/task  10433 (learning   40) by gen 15.2 15.9 17.8 16.9 21.0
+0 SAME   SHAPE solved  30.9% wrong  4.4 units/task   9239 (learning  163) by gen 15.2 32.5 34.9 35.4 36.2
+smoothing 100
+0 SAME   FRESH solved  13.2% wrong  4.2 units/task  10794 (learning   16) by gen 11.4 12.2 14.6 12.2 15.2
+0 SAME   ALL   solved  21.4% wrong  4.8 units/task  10072 (learning   31) by gen 11.4 21.6 24.0 24.0 26.2
+0 SAME   INV   solved  25.7% wrong  4.5 units/task   9861 (learning  118) by gen 13.0 27.8 29.1 29.2 29.4
+0 SAME   SHAPEF solved  16.8% wrong  4.4 units/task  10500 (learning   38) by gen 14.9 17.5 18.1 15.2 18.4
+0 SAME   SHAPE solved  35.0% wrong  4.9 units/task   9045 (learning  171) by gen 14.9 35.1 41.1 41.6 42.5
+smoothing 4
+1 SAME   FRESH solved  14.7% wrong 11.5 units/task   9890 (learning   17) by gen 14.8 15.2 13.6 16.2 13.5
+1 SAME   ALL   solved  15.1% wrong 11.8 units/task   9608 (learning   36) by gen 14.8 14.4 14.5 16.0 15.9
+1 SAME   INV   solved  14.2% wrong 11.3 units/task   9908 (learning  158) by gen 13.0 14.4 12.1 16.0 15.5
+1 SAME   SHAPEF solved  14.4% wrong 11.2 units/task   9927 (learning   46) by gen 13.5 14.9 14.5 15.4 13.6
+1 SAME   SHAPE solved  17.0% wrong 12.3 units/task   9653 (learning  215) by gen 13.5 18.1 17.8 17.8 17.8
+smoothing 30
+1 SAME   FRESH solved  14.2% wrong 11.4 units/task  10024 (learning   17) by gen 13.6 15.4 13.5 16.0 12.6
+1 SAME   ALL   solved  18.2% wrong 13.2 units/task   9391 (learning   36) by gen 13.6 17.0 18.2 20.6 21.6
+1 SAME   INV   solved  19.9% wrong 13.5 units/task   9409 (learning  153) by gen 13.8 19.2 19.2 23.4 23.9
+1 SAME   SHAPEF solved  16.1% wrong 11.8 units/task   9794 (learning   43) by gen 14.9 18.0 16.2 18.2 13.0
+1 SAME   SHAPE solved  23.5% wrong 13.6 units/task   9005 (learning  187) by gen 14.9 23.4 24.1 27.5 27.6
+smoothing 100
+1 SAME   FRESH solved  12.7% wrong 11.0 units/task  10205 (learning   17) by gen 12.6 12.4 11.4 14.5 12.4
+1 SAME   ALL   solved  16.0% wrong 13.0 units/task   9660 (learning   34) by gen 12.6 14.9 15.0 18.9 18.6
+1 SAME   INV   solved  20.3% wrong 13.2 units/task   9425 (learning  135) by gen 15.1 19.2 20.0 24.5 22.5
+1 SAME   SHAPEF solved  16.1% wrong 11.5 units/task   9872 (learning   43) by gen 15.2 18.1 15.6 17.9 13.4
+1 SAME   SHAPE solved  25.1% wrong 13.7 units/task   8949 (learning  189) by gen 15.2 24.4 27.0 29.2 29.8
+

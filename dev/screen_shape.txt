@@ -1,0 +1,39 @@
+regression ok
+KB 4
+0 SAME   NEVER solved   8.3% wrong  3.0 units/task  11300 (learning    0) by gen 5.7 8.7 9.7 8.7 8.7
+0 SAME   ALL   solved  18.5% wrong  2.6 units/task  10315 (learning   31) by gen 14.5 19.0 20.3 20.3 18.5
+0 SAME   TRUE  solved  37.3% wrong  5.7 units/task   8635 (learning    0) by gen 27.3 38.3 43.0 37.5 40.3
+0 SAME   TRUEI solved  37.3% wrong  5.4 units/task   8861 (learning    0) by gen 26.5 38.7 42.2 39.0 40.2
+0 SAME   TRUES solved  50.3% wrong  6.0 units/task   7861 (learning    0) by gen 36.0 52.0 53.5 55.3 54.7
+0 SAME   INV   solved  19.2% wrong  3.6 units/task  10336 (learning  130) by gen 14.8 20.0 21.3 20.0 19.7
+0 SAME   SHAPEF solved  16.5% wrong  3.4 units/task  10499 (learning   41) by gen 17.0 17.0 18.7 13.3 16.5
+0 SAME   SHAPE solved  23.2% wrong  3.3 units/task   9937 (learning  164) by gen 17.0 21.5 26.3 26.3 24.8
+KB 30
+0 SAME   NEVER solved   8.3% wrong  3.0 units/task  11300 (learning    0) by gen 5.7 8.7 9.7 8.7 8.7
+0 SAME   ALL   solved  18.5% wrong  2.6 units/task  10315 (learning   31) by gen 14.5 19.0 20.3 20.3 18.5
+0 SAME   TRUE  solved  37.3% wrong  5.7 units/task   8635 (learning    0) by gen 27.3 38.3 43.0 37.5 40.3
+0 SAME   TRUEI solved  37.3% wrong  5.4 units/task   8861 (learning    0) by gen 26.5 38.7 42.2 39.0 40.2
+0 SAME   TRUES solved  53.4% wrong  6.1 units/task   7895 (learning    0) by gen 42.7 55.0 57.3 57.0 54.8
+0 SAME   INV   solved  19.2% wrong  3.6 units/task  10336 (learning  130) by gen 14.8 20.0 21.3 20.0 19.7
+0 SAME   SHAPEF solved  16.4% wrong  3.8 units/task  10548 (learning   39) by gen 15.0 16.3 18.0 13.7 19.0
+0 SAME   SHAPE solved  28.7% wrong  3.5 units/task   9491 (learning  151) by gen 15.0 29.3 33.0 32.8 33.2
+regression (expected ok only for d=0): differs
+KB 4
+1 SAME   NEVER solved   7.9% wrong 10.2 units/task  10699 (learning    0) by gen 7.0 9.0 7.5 9.2 6.8
+1 SAME   ALL   solved  15.0% wrong 13.5 units/task   9433 (learning   37) by gen 15.0 13.2 14.2 16.8 15.7
+1 SAME   TRUE  solved  35.3% wrong 16.4 units/task   7777 (learning    0) by gen 29.7 36.2 35.5 39.2 36.0
+1 SAME   TRUEI solved  34.2% wrong 15.4 units/task   8172 (learning    0) by gen 28.7 34.3 33.7 38.0 36.3
+1 SAME   TRUES solved  45.3% wrong 16.0 units/task   7276 (learning    0) by gen 36.8 45.3 43.8 53.2 47.2
+1 SAME   INV   solved  13.6% wrong 13.0 units/task   9787 (learning  167) by gen 12.5 14.3 10.7 16.0 14.3
+1 SAME   SHAPEF solved  13.9% wrong 12.4 units/task   9832 (learning   46) by gen 12.7 15.8 13.2 15.3 12.3
+1 SAME   SHAPE solved  16.0% wrong 14.2 units/task   9544 (learning  222) by gen 12.7 17.2 16.8 16.2 17.2
+KB 30
+1 SAME   NEVER solved   7.9% wrong 10.2 units/task  10699 (learning    0) by gen 7.0 9.0 7.5 9.2 6.8
+1 SAME   ALL   solved  15.0% wrong 13.5 units/task   9433 (learning   37) by gen 15.0 13.2 14.2 16.8 15.7
+1 SAME   TRUE  solved  35.3% wrong 16.4 units/task   7777 (learning    0) by gen 29.7 36.2 35.5 39.2 36.0
+1 SAME   TRUEI solved  34.2% wrong 15.4 units/task   8172 (learning    0) by gen 28.7 34.3 33.7 38.0 36.3
+1 SAME   TRUES solved  47.0% wrong 16.4 units/task   7275 (learning    0) by gen 41.7 49.7 45.7 51.2 47.0
+1 SAME   INV   solved  13.6% wrong 13.0 units/task   9787 (learning  167) by gen 12.5 14.3 10.7 16.0 14.3
+1 SAME   SHAPEF solved  15.6% wrong 13.4 units/task   9660 (learning   43) by gen 15.0 18.5 15.0 17.7 12.0
+1 SAME   SHAPE solved  22.5% wrong 15.8 units/task   8882 (learning  201) by gen 15.0 22.7 21.8 26.2 27.0
+

@@ -1,0 +1,2 @@
+# frozen settings, read by run.sh and verify.sh
+export GENS=8 TASKS=200 LIMIT=12000 MULT=3 KF=4 KA=30 KIF=30 KIN=100 ARMS=FRESH,ALL,GUARD,SHAPEF,HAND,SHAPE,EVOF,EVO2,META2

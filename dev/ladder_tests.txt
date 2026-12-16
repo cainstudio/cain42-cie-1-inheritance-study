@@ -1,0 +1,21 @@
+T1  NOT SUPPORTED +13.29 [+11.23, +15.38] bar +3 | corrected p 0.0511 | better in 8 of 8 lineages | work per task -901 | Inheritance helps: full engine v the same engine inheriting nothing (SAME)
+T2  NOT SUPPORTED  +7.25 [+4.50, +10.12] bar +3 | corrected p 0.0845 | better in 6 of 8 lineages | work per task -589 | First handover: T1 in generation 1 alone (SAME)
+T3  NOT SUPPORTED +20.78 [+18.87, +23.12] bar +3 | corrected p 0.0511 | better in 8 of 8 lineages | It repays its cost: full engine v never learning at equal total work (SAME)
+T4  NO DATA  Unseen domain, inheritance: T1 on grids only
+T5  NO DATA  Unseen domain, cost: T3 on grids only
+T6  NOT SUPPORTED  +8.50 [+7.22, +9.71] bar +2 | corrected p 0.0511 | better in 8 of 8 lineages | work per task -746 | Finished inventions alone are worth inheriting: HAND v SHAPEF (SAME)
+T7  NOT SUPPORTED  +7.00 [+4.82, +9.24] bar +2 | corrected p 0.0511 | better in 8 of 8 lineages | work per task -218 | Inventions help: full engine v adaptive inheritance without them (SAME)
+T8  NOT SUPPORTED  +1.12 [+0.64, +1.53] bar +2 | corrected p 0.0783 | better in 7 of 8 lineages | work per task +46 | Choosing per task beats always inheriting: full engine v SHAPE (mean of four worlds)
+T9  NOT SUPPORTED  +0.29 [+0.10, +0.49] bar +1 | corrected p 0.1314 | better in 6 of 8 lineages | work per task -22 | Second order: inheriting trust in the learning methods v starting it afresh (mean of four worlds)
+T10 NOT SUPPORTED  +0.63 [+0.07, +1.21] bar +0.5 | corrected p 0.2101 | better in 6 of 8 lineages | Gain from inheriting still rises after generation 2: slope over generations 2 to 7, points per generation (SAME)
+T11 NOT SUPPORTED  -2.94 [-3.37, -2.53] bar -1 | corrected p 1.0000 | better in 0 of 8 lineages | No harm when nothing is shared: full engine v never learning at equal total work (FLAT), allowing 1 point
+T12 NOT SUPPORTED -16.07 [-25.00, -8.93] bar +5 | corrected p 1.0000 | better in 0 of 8 lineages | Inheritance helps find something new: brand-new blocks invented whole in their first generation, full engine v the same engine inheriting nothing (DRIFT), % of 7
+T13 NOT SUPPORTED  +4.58 [+3.26, +5.86] bar +2 | corrected p 0.0511 | better in 8 of 8 lineages | work per task -395 | Finished inventions still help when one block changes each generation: HAND v SHAPEF (DRIFT)
+
+Brand-new blocks found (DRIFT, generations 1 to 7)
+SHAPEF  13 of 56 | 0.11 per million units of work | 65 new inventions made
+HAND    10 of 56 | 0.09 per million units of work | 32 new inventions made
+SHAPE   1 of 56 | 0.01 per million units of work | 33 new inventions made
+EVOF    15 of 56 | 0.13 per million units of work | 62 new inventions made
+EVO2    6 of 56 | 0.05 per million units of work | 70 new inventions made
+META2   3 of 56 | 0.02 per million units of work | 66 new inventions made
