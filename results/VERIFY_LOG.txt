@@ -1,0 +1,17 @@
+verify Thu Dec 17 01:22:28 AM UTC 2026
+192 result files rechecked with separately written operations
+analysis: reproduced exactly
+planned tests: reproduced exactly
+genome HAND: reproduced exactly
+genome EVO2: reproduced exactly
+PASS
+verify exit 0
+tamper Thu Dec 17 01:47:09 AM UTC 2026
+passes  unchanged copy
+caught  a wrong answer relabelled as right
+caught  an unsolved task given a made-up program
+caught  one step changed in a right answer
+caught  recorded work pushed over the limit
+ALL CAUGHT
+tamper exit 0
+BOTH FINISHED Thu Dec 17 01:53:22 AM UTC 2026
