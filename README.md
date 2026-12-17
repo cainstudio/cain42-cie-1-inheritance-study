@@ -51,7 +51,7 @@ Mean of the three domains.
 - T4 and T5 show the engine works in an unseen domain, not that knowledge moved between domains: each lineage stays in one.
 - Nothing here compares an earlier and a later improver from the same start. A separate study is being prepared for that.
 - Joining repeated steps into new operations is a known method ([DreamCoder](https://arxiv.org/abs/2006.08381), [Stitch](https://arxiv.org/abs/2211.16605)). An AI agent (Claude) wrote the engine, its learning rules and the worlds. The engine finds the operations itself.
-- **Random numbers, found after the run:** neighbouring seeds use different stretches of one random stream. In the SWITCH world the stretches overlap, because a lineage uses 1.27 to 1.51 million draws and seeds are 1,000,003 apart. On development seeds 1 and 2 for lists, none of 1,600 tasks were identical and 2 had the same inputs. The other worlds checked do not overlap. No engine is favoured, but SWITCH lineages are not fully independent. SWITCH enters only T8 and T9, which were not supported.
+- **Random numbers, found after the run:** neighbouring seeds use different stretches of one random stream. In the SWITCH world the stretches overlap, because a lineage uses 1.27 to 1.59 million draws and seeds are 1,000,003 apart. On development seeds 1 and 2 for lists, none of 1,600 tasks were identical and 2 had the same inputs. The other worlds checked do not overlap. No engine is favoured, but SWITCH lineages are not fully independent. SWITCH enters only T8 and T9, which were not supported.
 - All checks were internal. Nobody outside the project has reproduced this study.
 
 ## Check it yourself
